@@ -1,0 +1,50 @@
+# Virtual environments
+venv/
+*/venv/
+.venv/
+
+# Environment variables & secrets
+.env
+.env.*
+kaggle.json
+
+# Local Hugging Face checkout and legacy Streamlit folder
+/deepfake-detector/
+/streamlit/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Model checkpoints & large artifacts (excluded from Git)
+*.pth
+*.pt
+*.onnx
+*.bin
+*.safetensors
+
+# Datasets & preprocessed sequence arrays
+deepfake_data/
+processed_sequences/
+test_videos/
+*.npy
+*.npz
+*.zip
+
+# Temporary files & logs
+temp_*.mp4
+temp_*.avi
+temp_*.mov
+temp_*.mkv
+*.log
